@@ -1,0 +1,11 @@
+# Nan-Mudhalvan
+This program will sensing the touch sensor if any touch sensed the LED will indicates
+const int touch_sensor_pin = 2;
+const int LED_pin = 3 ;
+void (setup){
+  Serial.begin(9600);
+  pinMode(TOUCH_SENSOR_PIN, INPUT);
+  pinMode(LED_PIN, OUTPUT);
+}
+
+
